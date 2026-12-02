@@ -154,6 +154,7 @@ export function useLeetCodeStats(username = "Ragunthan") {
     queryKey: ["leetcode-stats", username],
     queryFn: () => fetchLiveLeetCodeStats(username),
     initialData: FALLBACK_STATS,
+    initialDataUpdatedAt: 0,
     staleTime: 60 * 1000, // 1 minute
     refetchInterval: 5 * 60 * 1000, // Auto-refresh every 5 minutes
     refetchOnWindowFocus: true,
