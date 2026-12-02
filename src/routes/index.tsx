@@ -18,9 +18,9 @@ import { useHydrated } from "@/hooks/useReducedMotionPref";
 const ParticlesBackground = lazy(() => import("@/components/ParticlesBackground"));
 const CustomCursor = lazy(() => import("@/components/CustomCursor"));
 
-const title = "Ragunthan P R — Student Portfolio";
+const title = "Ragunthan P R — Cloud & DevOps Engineer";
 const description =
-  "Portfolio of Ragunthan P R, a student building modern, scalable and intelligent digital experiences with React, Java and Node.js.";
+  "Portfolio of Ragunthan P R, a Cloud & DevOps Engineer building resilient AWS infrastructure, Terraform IaC, Kubernetes platforms, and distributed systems.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

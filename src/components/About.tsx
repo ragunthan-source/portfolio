@@ -1,9 +1,23 @@
 import { motion } from "framer-motion";
 import { about } from "@/data/portfolio";
 import { fadeUp, scaleIn, stagger, viewportOnce } from "@/lib/motion";
+import { useLeetCodeStats } from "@/hooks/useLeetCodeStats";
 import PageTransition from "./PageTransition";
 
 export default function About() {
+  const { data: lc } = useLeetCodeStats("Ragunthan");
+
+  const stats = [
+    { label: "Degree", value: "B.E. CSE" },
+    { label: "CGPA", value: "7.5 / 10" },
+    { label: "SIH 2025", value: "Grand Finalist" },
+    {
+      label: "LeetCode Solved",
+      value: `${lc.totalSolved}`,
+      live: lc.isLive,
+    },
+  ];
+
   return (
     <PageTransition id="about" label="About me" variants={fadeUp}>
       <div className="section-shell">
@@ -52,19 +66,21 @@ export default function About() {
           variants={stagger(0.09)}
           className="mt-20 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border lg:grid-cols-4"
         >
-          {about.stats.map((s) => (
+          {stats.map((s) => (
             <motion.div key={s.label} variants={scaleIn} className="bg-background px-6 py-8">
-              <dt className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
-                {s.label}
+              <dt className="flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-muted-foreground">
+                <span>{s.label}</span>
+                {s.live && (
+                  <span
+                    className="inline-block size-1.5 rounded-full bg-cyan-400 shadow-[0_0_8px_#00f0ff]"
+                    title="Auto-synced from LeetCode"
+                  />
+                )}
               </dt>
-              <dd className="mt-3 font-display text-3xl font-semibold">{s.value}</dd>
+              <dd className="mt-3 font-display text-3xl font-semibold tabular-nums">{s.value}</dd>
             </motion.div>
           ))}
         </motion.dl>
-        <p className="mt-3 text-xs text-muted-foreground">
-          Stats are editable placeholders — update them in{" "}
-          <code className="text-foreground/80">src/data/portfolio.ts</code>.
-        </p>
       </div>
     </PageTransition>
   );

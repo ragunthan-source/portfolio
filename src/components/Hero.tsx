@@ -35,7 +35,7 @@ export default function Hero() {
             variants={fadeUp}
             className="mt-5 font-display text-[clamp(1.05rem,2.2vw,1.6rem)] text-muted-foreground"
           >
-            Full-Stack Web &amp; Mobile Developer
+            {profile.subtitle}
           </motion.p>
 
           <motion.p
@@ -64,17 +64,17 @@ export default function Hero() {
           </motion.div>
         </motion.div>
 
-        {/* Right Side: 3D Glowing Swirling Particle Sphere matching ro.webp */}
+        {/* Right Side: Interactive 3D Tech Earth Globe */}
         <motion.div
           initial={{ opacity: 0, scale: 0.9, filter: "blur(14px)" }}
           animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
           transition={{ duration: 1.1, ease: EASE, delay: 0.2 }}
           className="relative order-first aspect-square w-full max-w-[34rem] justify-self-center lg:order-none"
         >
-          {/* Subtle Outer Blue Glow Aura */}
-          <div className="absolute inset-0 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(0,210,255,0.18),rgba(29,78,216,0.08)_50%,transparent_75%)] pointer-events-none blur-2xl" />
+          {/* Subtle Outer Dark Blue Glow Aura */}
+          <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(29,78,216,0.22),rgba(0,180,255,0.08)_48%,transparent_75%)] blur-2xl" />
 
-          <div className="relative h-full w-full overflow-hidden rounded-full border border-blue-500/20 bg-background/40 shadow-[0_0_60px_rgba(29,78,216,0.25)] backdrop-blur-sm">
+          <div className="relative h-full w-full overflow-hidden rounded-full border border-blue-500/20 bg-black/50 shadow-[0_0_60px_rgba(29,78,216,0.28)] backdrop-blur-sm">
             {hydrated && (
               <Suspense fallback={null}>
                 <ThreeScene />
@@ -89,7 +89,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2, duration: 0.6 }}
-        className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-xs tracking-widest text-muted-foreground sm:inline-flex hover:text-blue-400 transition-colors"
+        className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-xs tracking-widest text-muted-foreground transition-colors hover:text-blue-400 sm:inline-flex"
         aria-label="Scroll to About"
       >
         SCROLL

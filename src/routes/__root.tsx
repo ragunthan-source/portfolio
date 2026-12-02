@@ -72,11 +72,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ragunthan P R — Student Portfolio" },
+      { title: "Ragunthan P R — Cloud & DevOps Engineer" },
       {
         name: "description",
         content:
-          "Portfolio of Ragunthan P R, a student building modern, scalable and intelligent digital experiences.",
+          "Portfolio of Ragunthan P R, a Cloud & DevOps Engineer building resilient AWS infrastructure, Terraform IaC, Kubernetes platforms, and distributed systems.",
       },
       { name: "author", content: "Ragunthan P R" },
       { name: "theme-color", content: "#050505" },

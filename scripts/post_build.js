@@ -15,10 +15,10 @@ if (fs.existsSync(assetsDir)) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ragunthan P R — Student Portfolio</title>
-    <meta name="description" content="Portfolio of Ragunthan P R, a student building modern, scalable and intelligent digital experiences." />
+    <title>Ragunthan P R — Cloud &amp; DevOps Engineer</title>
+    <meta name="description" content="Portfolio of Ragunthan P R, a Cloud & DevOps Engineer building resilient AWS infrastructure, Terraform IaC, Kubernetes platforms, and distributed systems." />
     <meta name="author" content="Ragunthan P R" />
-    <meta name="theme-color" content="#060913" />
+    <meta name="theme-color" content="#000000" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
     <link rel="icon" type="image/png" href="/favicon.png?v=3" />
     <link rel="shortcut icon" href="/favicon.ico?v=3" />

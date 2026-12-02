@@ -8,7 +8,7 @@ type Props = {
   onClick?: () => void;
   variant?: "solid" | "ghost";
   className?: string;
-  download?: boolean;
+  download?: boolean | string;
   external?: boolean;
   type?: "button" | "submit";
   disabled?: boolean;
@@ -56,6 +56,13 @@ export default function MagneticButton({
     </>
   );
 
+  const downloadProps =
+    typeof download === "string"
+      ? { download }
+      : download
+        ? { download: "" }
+        : {};
+
   return (
     <motion.div
       ref={ref}
@@ -72,7 +79,7 @@ export default function MagneticButton({
           href={href}
           aria-label={ariaLabel}
           className={`${base} ${styles} ${className}`}
-          {...(download ? { download: "" } : {})}
+          {...downloadProps}
           {...(external ? { target: "_blank", rel: "noreferrer noopener" } : {})}
         >
           {inner}

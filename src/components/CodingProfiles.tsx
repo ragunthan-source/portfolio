@@ -16,7 +16,7 @@ export default function CodingProfiles() {
           whileInView="show"
           viewport={viewportOnce}
           variants={stagger(0.1)}
-          className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-12 grid gap-6 sm:grid-cols-2"
         >
           {codingProfiles.map((p) => (
             <ProfileCard key={p.name} {...p} />
