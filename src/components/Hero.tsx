@@ -18,7 +18,7 @@ export default function Hero() {
       aria-label="Introduction"
       className="relative flex min-h-[100svh] items-center pt-24 pb-12"
     >
-      <div className="section-shell grid w-full items-center gap-12 lg:grid-cols-[1.15fr_1fr]">
+      <div className="section-shell grid w-full max-w-[86rem] items-center gap-8 lg:grid-cols-[0.88fr_1.32fr] lg:gap-4">
         <motion.div initial="hidden" animate="show" variants={stagger(0.1, 0.15)}>
           <motion.p variants={fadeUp} className="eyebrow">
             {profile.role}
@@ -64,17 +64,17 @@ export default function Hero() {
           </motion.div>
         </motion.div>
 
-        {/* Right Side: Interactive 3D Tech Earth Globe */}
+        {/* Right Side: Interactive 3D Hybrid Cloud Architecture */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.9, filter: "blur(14px)" }}
+          initial={{ opacity: 0, scale: 0.94, filter: "blur(12px)" }}
           animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
           transition={{ duration: 1.1, ease: EASE, delay: 0.2 }}
-          className="relative order-first aspect-square w-full max-w-[34rem] justify-self-center lg:order-none"
+          className="relative order-first aspect-[5/4] w-full max-w-[48rem] justify-self-center lg:order-none lg:aspect-[13/10]"
         >
-          {/* Subtle Outer Dark Blue Glow Aura */}
-          <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgba(29,78,216,0.22),rgba(0,180,255,0.08)_48%,transparent_75%)] blur-2xl" />
+          {/* Subtle Ambient Radial Glow */}
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_48%,rgba(29,78,216,0.2),rgba(0,240,255,0.08)_46%,transparent_72%)] blur-2xl" />
 
-          <div className="relative h-full w-full overflow-hidden rounded-full border border-blue-500/20 bg-black/50 shadow-[0_0_60px_rgba(29,78,216,0.28)] backdrop-blur-sm">
+          <div className="relative h-full w-full">
             {hydrated && (
               <Suspense fallback={null}>
                 <ThreeScene />
